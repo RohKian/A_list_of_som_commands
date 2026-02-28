@@ -1,0 +1,2 @@
+# A_list_of_som_commands
+为像我一样健忘的人自备的一些命令清单
